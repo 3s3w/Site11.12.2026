@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog: ASO</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tiny5&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="index.html"><button class="button">Главное</button></a>
+      <a href="about.html"><button class="button">Dr.Kel</button></a>
+      <a href="aso.html"><button class="button">ASO</button></a>
+      <a href="contact.html"><button class="button">Обратная связь</button></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="mainborder aso-content">
+      <img src="assets/aso.png" class="aso-photo" alt="ASO">
+      <p>
+        Alpen Signal Observatorium — некоммерческая организация, посвящает себя
+        научным исследованиям «любыми необходимыми средствами». ASO владеет
+        и управляет массивом, на территории. ASO была основана как минимум
+        к 1950-м годам. Примерно в 1974 году ASO наняла строительную компанию
+        W Ziegler для строительства объектов в Лесу Дункельталер и приобрела
+        оборудование для изучения Сигналов у компании STOLAS. В какой-то момент
+        объект был заброшен и пришёл в упадок. В настоящее время доктор Кел
+        работает на теперь уже заброшенном объекте в рамках того, что ASO
+        называет «Операция Канарейка».
+      </p>
+
+      <h2 class="aso-staff-title">СОТРУДНИКИ ASO:</h2>
+
+      <div class="aso-staff">
+        <div class="staff-card">
+          <p class="staff-name">Dr. Bao — Главный учёный</p>
+          <img src="assets/Dr_Bao.webp" class="staff-photo" alt="Dr. Bao">
+        </div>
+
+        <div class="staff-card">
+          <p class="staff-name">Proffesor Lea — Главный куратор</p>
+          <img src="assets/Proffesor_Lea.webp" class="staff-photo" alt="Proffesor Lea">
+        </div>
+
+        <div class="staff-card">
+          <p class="staff-name">Doctor Ena — Сотрудник головного офиса</p>
+          <img src="assets/Dr_Ena.webp" class="staff-photo" alt="Doctor Ena">
+        </div>
+
+        <div class="staff-card">
+          <p class="staff-name">Doctor Max — Сотрудник головного офиса</p>
+          <img src="assets/Dr_Max.webp" class="staff-photo" alt="Doctor Max">
+        </div>
+
+        <div class="staff-card">
+          <p class="staff-name">Dr. Kel — Текущий оператор</p>
+          <img src="assets/Dr_Kel.webp" class="staff-photo" alt="Dr. Kel">
+        </div>
+
+        <div class="staff-card">
+          <p class="staff-name">Dr. Dee — Предыдущий оператор</p>
+          <img src="assets/Dr_Dee.webp" class="staff-photo" alt="Dr. Dee">
+        </div>
+      </div>
+
+      <audio id="bg-music" controls loop>
+        <source src="assets/track.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+      </audio>
+    </section>
+  </main>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>
